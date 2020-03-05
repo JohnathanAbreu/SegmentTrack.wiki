@@ -48,5 +48,5 @@ By so, the segmentation result over the frame also change.
 ![Picture8](https://user-images.githubusercontent.com/44913276/75938220-f8f90a80-5e65-11ea-9fca-25999b9fac3d.png)
 
 
-Once the algorithm is set to run, the user can interact with program, toggle the segmentation mode, radius mode, pause the program and so on. A list of the hotkeys to press is in the hotkeys section.
+Once the algorithm is set to run, the user can interact with program, toggle the segmentation mode, radius mode, pause the program and so on. A list of the hotkeys to press is in the Hotkeys page.
 
