@@ -42,7 +42,7 @@ This is an example using a fake kidney image.
 
 As mentioned before, the segmentation step can be toggled between Canny Algorithm and Adaptive Threshold. 
 Using Canny, the low and high threshold of the canny algorithm can be changed in real time through the slide bars.
-By so, the segmentation and contours also change.
+By so, the segmentation result over the frame also change.
 
 ![Picture8](https://user-images.githubusercontent.com/44913276/75938220-f8f90a80-5e65-11ea-9fca-25999b9fac3d.png)
 
