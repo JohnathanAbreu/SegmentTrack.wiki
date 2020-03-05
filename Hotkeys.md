@@ -1,6 +1,6 @@
-**Left-click**         /                    Insert Landmark point
+**Left-click**                          Insert Landmark point
 
-**Right-click**                       Resets TrackPoint assignment
+**Right-click**           Resets TrackPoint assignment
 
 **ALT + left-click**                  Pauses program
 
