@@ -1,6 +1,7 @@
 Welcome to the SegmentTrack wiki!
 
-
+This program allows one to choose on-the-fly, zones in a video to segment and track and also to switch the algorithm segmentation mode, tracking mode, pause the program and more. It works using descriptors/features of extracted edges of the image and matching those features inter-frame. This program could have applications in robot vision, camera stabilization, scene-awareness for self-guiding, surveillance systems and so on. 
+ 
 It starts by pre-processing the frame. Enhanced Local Contrast (CLAHE) and median filter is used. 
 
 ![Picture1](https://user-images.githubusercontent.com/44913276/75934638-d104a980-5e5b-11ea-8561-b147d73b655e.png)
