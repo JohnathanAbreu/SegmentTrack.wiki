@@ -36,7 +36,8 @@ This is an example using a fake kidney image.
 
 ![Picture5 5](https://user-images.githubusercontent.com/44913276/75937592-204ed800-5e64-11ea-9dbe-9e9cbdf4d58c.png)
 
-![Picture6 5](https://user-images.githubusercontent.com/44913276/75937957-2b563800-5e65-11ea-98a3-accd733e6e95.png)
+![Picture6 5](https://user-images.githubusercontent.com/44913276/75938667-1a0e2b00-5e67-11ea-93b0-6c64247bc470.png)
+
 
 
 As mentioned before, the segmentation step can be toggled between Canny Algorithm and Adaptive Threshold. 
