@@ -30,7 +30,21 @@ Once the user selects which contour to track by placing the purple circle next t
 
 ![Picture4](https://user-images.githubusercontent.com/44913276/75936749-d238d500-5e61-11ea-925b-ac347e6ac32b.png)
 
+In case the edges in the video are harder to track, there is a functionality that may help. It stills choses a centroid to track and feature-match, but it lays all contours that have centroids within a radius on the final frame. 
+To perform well, the chosen centroid must be high contrast and stable edge (a landmark). 
+This is an example using a fake kidney image. 
+
+![Picture5 5](https://user-images.githubusercontent.com/44913276/75937592-204ed800-5e64-11ea-9dbe-9e9cbdf4d58c.png)
+
+![Picture6 5](https://user-images.githubusercontent.com/44913276/75937957-2b563800-5e65-11ea-98a3-accd733e6e95.png)
 
 
+As mentioned before, the segmentation step can be toggled between Canny Algorithm and Adaptive Threshold. 
+Using Canny, the low and high threshold of the canny algorithm can be changed in real time through the slide bars.
+By so, the segmentation and contours also change.
 
+![Picture8](https://user-images.githubusercontent.com/44913276/75938220-f8f90a80-5e65-11ea-9fca-25999b9fac3d.png)
+
+
+Once the algorithm is set to run, the user can interact with program, toggle the segmentation mode, radius mode, pause the program and so on. A list of the hotkeys to press is in the hotkeys section.
 
