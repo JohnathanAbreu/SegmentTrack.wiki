@@ -1,3 +1,3 @@
 Welcome to the SegmentTrack wiki!
 
-![](C:\Users\abcd\Desktop\imagens pro WIKI)
+![](C:\Users\abcd\Desktop\imagens pro WIKI\Picture1)
